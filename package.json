@@ -1,0 +1,8 @@
+{
+  "name": "allure-storage-parallel-check",
+  "private": true,
+  "description": "Proves that parallel Allure 3 publishing to allure-report-storage keeps projects isolated and loses nothing",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "devDependencies": { "allure": "3.34.1" }
+}
